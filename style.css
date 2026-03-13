@@ -1,0 +1,136 @@
+*{
+
+margin:0;
+
+padding:0;
+
+box-sizing:border-box;
+
+font-family:Arial;
+
+}
+
+body{
+
+background:linear-gradient(120deg,#020024,#090979,#000);
+
+color:white;
+
+}
+
+/* NAVBAR */
+
+nav{
+
+position:fixed;
+
+top:0;
+
+width:100%;
+
+display:flex;
+
+justify-content:space-between;
+
+padding:10px 40px;
+
+background:black;
+
+}
+
+.logo{
+
+color:cyan;
+
+}
+
+nav ul{
+
+display:flex;
+
+list-style:none;
+
+}
+
+nav ul li{
+
+margin:10px;
+
+}
+
+nav ul li a{
+
+color:white;
+
+text-decoration:none;
+
+}
+
+/* SECTION */
+
+section{
+
+min-height:100vh;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+padding-top:80px;
+
+}
+
+/* CARD */
+
+.card{
+
+width:500px;
+
+padding:30px;
+
+background:rgba(0,0,0,0.6);
+
+box-shadow:0 0 20px cyan;
+
+text-align:center;
+
+}
+
+/* SKILLS */
+
+.skills span{
+
+margin:10px;
+
+padding:10px;
+
+border:1px solid cyan;
+
+}
+
+/* BOX */
+
+.box{
+
+margin:10px;
+
+padding:10px;
+
+border:1px solid purple;
+
+}
+
+/* PHOTO */
+
+.right img{
+
+width:250px;
+
+border-radius:50%;
+
+box-shadow:0 0 30px cyan;
+
+}
+          
